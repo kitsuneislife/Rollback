@@ -1,0 +1,16 @@
+[Unit]
+Description=Cover Change Wallpaper Service
+After=network.target dbus-user-session.service graphical-session.target
+Wants=dbus-user-session.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/lukas/.config/kitsuneislife/cover-change-wallpaper/
+# Wait up to 30s for the Quickshell process to appear (non-fatal). This avoids failing
+# wallpaper IPC calls when the desktop shell hasn't started yet.
+ExecStartPre=/bin/sh -c 'for i in $(seq 1 30); do pgrep -f quickshell >/dev/null 2>&1 && exit 0; sleep 1; done; echo "quickshell not found after 30s — continuing (wallpaper may fail until quickshell starts)" >&2; exit 0'
+ExecStart=/home/lukas/.config/kitsuneislife/cover-change-wallpaper/.venv/bin/python /home/lukas/.config/kitsuneislife/cover-change-wallpaper/script.py
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

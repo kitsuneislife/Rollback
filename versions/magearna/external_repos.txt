@@ -1,0 +1,3 @@
+# Add external git repositories here (one URL per line)
+https://github.com/vinceliuice/MacTahoe-icon-theme.git
+https://github.com/vinceliuice/MacTahoe-gtk-theme.git

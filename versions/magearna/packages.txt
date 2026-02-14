@@ -1,0 +1,63 @@
+# Base System
+base-devel
+git
+curl
+wget
+
+# Shell & Terminal
+fish
+starship
+neovim
+kitty
+pokemon-colorscripts-git
+fnm
+
+# Desktop Environment (Hyprland)
+hyprland
+hyprlock
+hypridle
+xdg-desktop-portal-hyprland
+qt6-wayland
+qt5-wayland
+
+# Apps
+thunar
+microsoft-edge-stable-bin
+visual-studio-code-bin
+
+# Tools & Utilities
+jq
+socat
+wl-clipboard
+grim
+slurp
+imagemagick
+libnotify
+dunst
+rofi-wayland
+swww
+playerctl
+
+# Python & Libraries (for wallpaper script)
+python
+python-pip
+python-pillow
+python-requests
+python-dotenv
+python-dbus-next
+
+# Theming
+nwg-look
+qt6ct
+kvantum
+
+# Specific Tools (Likely AUR)
+quickshell-git
+vicinae-git
+hexecute-git
+illogical-impulse-git
+
+# Fonts
+ttf-jetbrains-mono-nerd
+noto-fonts-emoji
+ttf-font-awesome
